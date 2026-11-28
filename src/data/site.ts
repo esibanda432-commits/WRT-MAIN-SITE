@@ -1,7 +1,7 @@
 // All copy and links live here so they can be edited without touching layout.
 
 // Where the floating Smart Hub chat button sends visitors. Replace with the live address of the Smart Hub site.
-export const SMART_HUB_URL = 'https://esibanda432-commits-4uss.bolt.host';
+export const SMART_HUB_URL = 'https://esibanda432-commits-mbtw.bolt.host/';
 
 export const company = {
   name: 'White Raven Tech',
